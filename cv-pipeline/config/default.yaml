@@ -1,0 +1,37 @@
+detector:
+  model_path: "yolov8n.pt"
+  confidence_threshold: 0.5
+  iou_threshold: 0.45
+  device: "auto"
+  input_size: 640
+  target_classes: [43]  # COCO 43 = knife. Change to custom classes after training.
+
+pose:
+  model_complexity: 1  # 0=lite, 1=full, 2=heavy
+  min_detection_confidence: 0.5
+  min_tracking_confidence: 0.5
+
+threat:
+  cone_angle_degrees: 30.0
+  cone_range_pixels: 400
+  min_arm_length_pixels: 50
+
+visualizer:
+  bbox_color: [0, 0, 255]
+  bbox_thickness: 2
+  cone_color: [0, 0, 255]
+  cone_alpha: 0.3
+  skeleton_color: [0, 255, 0]
+  show_confidence: true
+  show_fps: true
+
+server:
+  host: "0.0.0.0"
+  port: 8765
+  jpeg_quality: 80
+
+source:
+  type: "webcam"
+  path: 0
+  width: 1280
+  height: 720
