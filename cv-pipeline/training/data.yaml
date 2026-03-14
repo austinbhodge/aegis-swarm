@@ -1,0 +1,12 @@
+# YOLOv8 dataset configuration for weapon detection
+# Update paths to point to your dataset directories
+
+path: ../datasets
+train: images/train
+val: images/val
+
+# Class definitions
+names:
+  0: pistol
+  1: knife
+  2: rifle
