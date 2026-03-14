@@ -1,0 +1,19 @@
+[project]
+name = "aegis-fusion"
+version = "0.1.0"
+description = "Sensor fusion combining acoustic and CV data into unified threat picture"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24.0",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["ruff", "pytest"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W", "UP"]

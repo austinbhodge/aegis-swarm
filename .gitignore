@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+htmlcov/
+.coverage
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# ML model weights
+*.pt
+*.onnx
+*.engine
+*.tflite
+runs/
+
+# Datasets (large binary files)
+cv-pipeline/datasets/images/
+cv-pipeline/datasets/labels/
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
