@@ -153,7 +153,8 @@ class Pipeline:
 
                 # Stream to dashboard
                 if frame_server is not None:
-                    frame_server.set_frame(annotated)
+                    threat_count = sum(1 for _, _, t in results if t is not None)
+                    frame_server.set_frame(annotated, threat_count=threat_count, fps=fps)
 
                 # Display locally
                 if self.display:
